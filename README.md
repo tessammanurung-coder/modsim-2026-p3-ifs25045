@@ -2,4 +2,4 @@
 
 ## change logs
 
-- [28/022026 init project
+- [28/02/2026] init project
